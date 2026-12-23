@@ -718,5 +718,11 @@ button.row-bleed {
 
   .btn-primary:hover:not(:disabled) {
     border-color: ButtonText;
+    background: SelectedItem;
+  }
+
+  .btn-primary:focus-visible,
+  .switch input:focus-visible + .track {
+    outline-color: CanvasText;
   }
 }
